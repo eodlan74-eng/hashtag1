@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>해시태그 복사</title>
+
+<script>
+window.onload = function() {
+
+  const text = "#탱글엔젤 #잔망루피 #성수팝업 #팝업추천 #데패뉴";
+
+  navigator.clipboard.writeText(text).then(function() {
+    alert("해시태그가 복사되었습니다! 📸 인스타에 붙여넣기 해주세요!");
+  });
+
+};
+</script>
+
+</head>
+
+<body style="text-align:center; padding:60px; font-family:sans-serif;">
+
+<h2>📸 해시태그 자동 복사 중...</h2>
+<p>복사 후 인스타그램에 붙여넣기 해주세요!</p>
+
+<br><br>
+
+<button onclick="navigator.clipboard.writeText('#탱글엔젤 #잔망루피 #성수팝업 #팝업추천')">
+복사 안되면 클릭
+</button>
+
+</body>
+</html>
